@@ -1,0 +1,22 @@
+# Ignore data
+data/
+
+# Ignore logs
+logs/
+
+# Large / raw files
+*.csv
+*.zip
+*.pdf
+*.png
+
+# dbt
+target/
+dbt_packages/
+
+# credentials
+profiles.yml
+
+# python
+venv/
+__pycache__/
